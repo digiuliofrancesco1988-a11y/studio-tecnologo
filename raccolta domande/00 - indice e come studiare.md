@@ -22,12 +22,14 @@ Nelle commissioni già chiuse (es. codice 013) la scritta è **tre quesiti apert
 ## Aree
 
 1. Colture cellulari  
-2. Modelli animali in vivo  
-3. Biologia cellulare e molecolare  
-4. Gestione ricerca e documentazione  
-5. Legislazione universitaria e Statuto Sapienza  
+2. Modelli animali in vivo (3R, benessere)  
+3. Biologia cellulare e molecolare (PCR, proteine, clonaggio, immunologia)  
+4. Gestione ricerca e documentazione (quaderno, statistica di base)  
+5. Legislazione, Statuto, brevetti e bioetica di laboratorio  
 6. Inglese tecnico  
 7. Informatica di laboratorio  
 8. Metodo e competenze trasversali  
+
+Le voci rielaborano i corsi della magistrale in Biotecnologie mediche (cartella `UNI`) dove sono affini al bando 011: non sono sbobine copiate. Gli schemi e le figure si ridisegnano a mano prima della prova.
 
 Materiale non ufficiale. Verificare sempre il testo vigente di Statuto e norme.

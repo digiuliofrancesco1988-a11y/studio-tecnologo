@@ -26,7 +26,7 @@ Avvisi ufficiali: [trasparenza Sapienza](https://web.uniroma1.it/trasparenza/ban
 
 ## Contenuti
 
-**45 voci** in `raccolta domande`, suddivise in 8 aree:
+**55 voci** in `raccolta domande` (bando 011 + rielaborazione delle sbobine di magistrale affini), ciascuna con schema da ridisegnare. Figure in `studio/figure`.
 
 1. Colture cellulari  
 2. Modelli animali in vivo  

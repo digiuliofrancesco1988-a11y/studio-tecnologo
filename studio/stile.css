@@ -267,6 +267,28 @@ h3 { font-size: 22px; margin: 26px 0 8px; }
 .schema-zona-nome { display: block; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--verde); margin-bottom: 6px; }
 .schema-passo { border-left: 3px solid var(--verde-2); margin: 6px 0; padding: 4px 10px; font-family: var(--serif); font-size: 17px; }
 .schema-nota { font-size: 14px; color: var(--inchiostro-soft); margin: 8px 0 0; }
+.foto {
+  margin: 16px 0;
+  padding: 0;
+  background: white;
+  border: 1px solid var(--linea);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  background: #f3f7f8;
+}
+.foto figcaption {
+  font-size: 13px;
+  color: var(--inchiostro-soft);
+  padding: 8px 14px 12px;
+}
+.nodo { max-width: 11rem; }
 
 .voce h1 { font-size: 34px; }
 .sezione h3 {

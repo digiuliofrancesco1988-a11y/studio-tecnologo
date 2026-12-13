@@ -30,6 +30,14 @@ Il quaderno (carta o elettronico) registra in ordine cronologico ipotesi, proced
 
 Si scrive in giornata, senza spazi ambigui, con data e firma/identificativo. Si allegano o si referenziano file grezzi. Correzioni leggibili, non cancellature opache. La tracciabilità collega campione, passaggio cellulare, strumento e operatore. In un contenzioso o in una revisione, il quaderno vale più della memoria.
 
+```disegno
+titolo: Catena che deve reggere
+riga: Campione | Passaggio / lotto | Operatore
+freccia: stesso giorno
+riga: Procedura | File grezzo nominato | Conclusione
+nota: Correzione: riga, data, motivo. Non tipex.
+```
+
 ### Esempio
 
 Esperimento di citotossicità: densità, lotto terreno, strumento usato, file grezzi con nome standard, conclusione breve. Un errore di pipettaggio si annota, non si nasconde.
@@ -64,6 +72,14 @@ Una SOP (Standard Operating Procedure) descrive chi fa che cosa, con quali mater
 
 Ha scopo, campo di applicazione, responsabilità, materiali, passi numerati, controlli, smaltimento e riferimenti. Si revisiona con data e versione. Formare il personale sulla SOP vigente. Una SOP non letta non esiste: il tecnologo verifica l’applicazione, non solo la stesura.
 
+```disegno
+titolo: Una SOP che si può eseguire
+passo: Scopo e chi è responsabile
+passo: Materiali e passi numerati
+passo: Controlli e cosa fare se falliscono
+passo: Versione, data, formazione sulla vigente
+```
+
 ### Esempio
 
 SOP di autenticazione linee: frequenza, metodo, criterio di accettazione, cosa fare se fallisce, chi firma.
@@ -96,7 +112,15 @@ Analizzare significa organizzare i dati grezzi, controllarli, riassumerli con mi
 
 ### Nel dettaglio
 
-Si separano dati grezzi e fogli di lavoro elaborati. Si controllano outlier con criterio, non cancellandoli in silenzio. Media e dispersione, o mediane se la distribuzione lo chiede. Grafici con assi leggibili e n indicati. Il report distingue osservazione e interpretazione. Il tecnologo collabora col responsabile scientifico sulla lettura, e non «aggiusta» i punti per far tornare l’ipotesi.
+Si separano dati grezzi e fogli di lavoro elaborati. Si controllano outlier con criterio, non cancellandoli in silenzio. Media e dispersione, o mediane se la distribuzione lo chiede. Grafici con assi leggibili e n indicati. Il report distingue osservazione e interpretazione. Il tecnologo collabora col responsabile scientifico sulla lettura, e non «aggiusta» i punti per far tornare l’ipotesi. Dalle lezioni di Statistica biomedica: prima si descrive (n, centro, dispersione), poi si testa; il p-value non è la grandezza dell’effetto.
+
+```disegno
+titolo: Dal file allo scritto
+riga: Grezzo intoccato | Controllo di qualità | Tabella
+freccia: figura
+riga: n e dispersione | Test solo dopo il disegno | Frase di limite
+nota: Replica tecnica ≠ n biologico. Outlier: criterio scritto, non gomma.
+```
 
 ### Esempio
 
@@ -132,6 +156,14 @@ Pianificare significa fissare obiettivo, passi, tempi, materiali, competenze e c
 
 Si spezza il lavoro in tappe verificabili: preparare colture, validare saggio, produrre n biologici, analizzare, scrivere. Si anticipano colli di bottiglia (strumento condiviso, lotti in scadenza). Si tiene un margine per ripetizioni. Il tecnologo aggiorna il piano quando un controllo fallisce, non insiste alla cieca.
 
+```disegno
+titolo: Quattro tappe, un margine
+passo: Validare il saggio (controlli)
+passo: Produrre n biologici
+passo: Analizzare senza toccare il grezzo
+passo: Scrivere / figura — con tempo per ripetere
+```
+
 ### Esempio
 
 Per una deadline di abstract: settimana 1 validazione saggio, settimana 2-3 dati, settimana 4 figure e testo. Se la validazione fallisce, si riduce l’ambito invece di inventare tempi.
@@ -165,6 +197,14 @@ Open Science promuove accesso aperto a pubblicazioni e, dove possibile, ai dati.
 ### Nel dettaglio
 
 Il tecnologo prepara dataset con metadati (cosa, quando, come, con quale strumento), formati aperti quando possibile, e rispetta vincoli etici e di privacy. Non si pubblica ciò che non si può. Un archivio disordinato rende impossibile l’open data anche se l’intenzione c’è.
+
+```disegno
+titolo: FAIR in quattro lettere
+passo: Findable — nome, data, metadati
+passo: Accessible — dove sta, chi può
+passo: Interoperable — formato che si apre
+passo: Reusable — unità, protocollo, licenza / limiti
+```
 
 ### Esempio
 

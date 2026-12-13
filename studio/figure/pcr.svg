@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-labelledby="t d">
+  <title id="t">Tre fasi di un ciclo di PCR</title>
+  <desc id="d">Denaturazione, annealing, estensione in tre riquadri.</desc>
+  <rect width="640" height="240" fill="#f3f7f8"/>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="24" y="40" width="180" height="140" rx="10" fill="#fff" stroke="#0f4c5c" stroke-width="2"/>
+    <text x="114" y="68" text-anchor="middle" font-size="14" fill="#0f4c5c">1. Denaturazione</text>
+    <text x="114" y="92" text-anchor="middle" font-size="12" fill="#3a4a56">~95 °C</text>
+    <path d="M54 140 h120" stroke="#1a6b7c" stroke-width="3"/>
+    <path d="M54 155 h120" stroke="#1a6b7c" stroke-width="3"/>
+    <text x="114" y="178" text-anchor="middle" font-size="11" fill="#3a4a56">filamenti separati</text>
+    <rect x="230" y="40" width="180" height="140" rx="10" fill="#fff" stroke="#0f4c5c" stroke-width="2"/>
+    <text x="320" y="68" text-anchor="middle" font-size="14" fill="#0f4c5c">2. Annealing</text>
+    <text x="320" y="92" text-anchor="middle" font-size="12" fill="#3a4a56">primer</text>
+    <path d="M260 130 h120" stroke="#1a6b7c" stroke-width="3"/>
+    <path d="M280 145 h28" stroke="#8d3a2f" stroke-width="5"/>
+    <path d="M332 145 h28" stroke="#8d3a2f" stroke-width="5"/>
+    <text x="320" y="178" text-anchor="middle" font-size="11" fill="#3a4a56">specificità</text>
+    <rect x="436" y="40" width="180" height="140" rx="10" fill="#fff" stroke="#0f4c5c" stroke-width="2"/>
+    <text x="526" y="68" text-anchor="middle" font-size="14" fill="#0f4c5c">3. Estensione</text>
+    <text x="526" y="92" text-anchor="middle" font-size="12" fill="#3a4a56">polimerasi</text>
+    <path d="M466 130 h120" stroke="#1a6b7c" stroke-width="3"/>
+    <path d="M466 145 h90" stroke="#2a6f6f" stroke-width="5"/>
+    <text x="526" y="178" text-anchor="middle" font-size="11" fill="#3a4a56">copia del tratto</text>
+  </g>
+</svg>

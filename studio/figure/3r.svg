@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" aria-labelledby="t d">
+  <title id="t">Principi 3R</title>
+  <desc id="d">Replace, Reduce, Refine come tre blocchi collegati alla domanda scientifica.</desc>
+  <rect width="640" height="240" fill="#f3f7f8"/>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="220" y="16" width="200" height="44" rx="8" fill="#0f4c5c"/>
+    <text x="320" y="44" text-anchor="middle" font-size="15" fill="#f6f3ea">Domanda scientifica</text>
+    <path d="M320 60 v24" stroke="#1a6b7c" stroke-width="2"/>
+    <rect x="20" y="100" width="180" height="110" rx="10" fill="#fff" stroke="#0f4c5c" stroke-width="2"/>
+    <text x="110" y="128" text-anchor="middle" font-size="16" fill="#0f4c5c">Replace</text>
+    <text x="110" y="154" text-anchor="middle" font-size="13" fill="#152028">Sostituire</text>
+    <text x="110" y="176" text-anchor="middle" font-size="12" fill="#3a4a56">colture, organoidi,</text>
+    <text x="110" y="194" text-anchor="middle" font-size="12" fill="#3a4a56">dati già esistenti</text>
+    <rect x="230" y="100" width="180" height="110" rx="10" fill="#fff" stroke="#0f4c5c" stroke-width="2"/>
+    <text x="320" y="128" text-anchor="middle" font-size="16" fill="#0f4c5c">Reduce</text>
+    <text x="320" y="154" text-anchor="middle" font-size="13" fill="#152028">Ridurre</text>
+    <text x="320" y="176" text-anchor="middle" font-size="12" fill="#3a4a56">n calcolato,</text>
+    <text x="320" y="194" text-anchor="middle" font-size="12" fill="#3a4a56">niente extra a posteriori</text>
+    <rect x="440" y="100" width="180" height="110" rx="10" fill="#fff" stroke="#0f4c5c" stroke-width="2"/>
+    <text x="530" y="128" text-anchor="middle" font-size="16" fill="#0f4c5c">Refine</text>
+    <text x="530" y="154" text-anchor="middle" font-size="13" fill="#152028">Raffinire</text>
+    <text x="530" y="176" text-anchor="middle" font-size="12" fill="#3a4a56">dolore minimo,</text>
+    <text x="530" y="194" text-anchor="middle" font-size="12" fill="#3a4a56">endpoint, stabulazione</text>
+  </g>
+</svg>

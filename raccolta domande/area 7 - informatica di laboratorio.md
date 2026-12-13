@@ -30,6 +30,13 @@ Un foglio di calcolo organizza tabelle, calcola riassunti e produce grafici. Non
 
 Si separano foglio grezzo (sola lettura o copia) e foglio di analisi. Si usano formule, non valori ricopiati a mano. Si documentano unità e legende. Si evitano file «finale_v12_vero». Backup e nome standard (data_esperimento_operatore). Per statistiche più spinte si può citare un ambiente statistico, ma il foglio resta il minimo comune.
 
+```disegno
+titolo: Due fogli, un nome
+riga: Export strumento | Foglio grezzo | Foglio analisi (formule)
+freccia: figura
+riga: Assi e unità | Backup | Non «finale_v12»
+```
+
 ### Esempio
 
 Vitalità: colonne dose, replica, valore. Media e SD per formula. Grafico con assi etichettati. File grezzo del lettore archiviato a parte.
@@ -63,6 +70,14 @@ ImageJ (e Fiji) è un software aperto per visualizzare e misurare immagini scien
 ### Nel dettaglio
 
 Si usano scale bar, soglie, conteggi, profili di intensità. Si salvano le impostazioni e i risultati tabellari. Non si «abbellisce» un’immagine oltre i limiti etici della pubblicazione. Il tecnologo tiene il file originale e annota le operazioni.
+
+```disegno
+titolo: Immagine da laboratorio
+passo: File originale intoccato
+passo: Scala e parametri annotati
+passo: Misura (ImageJ) su copia
+passo: Tabella esportata, non solo screenshot
+```
 
 ### Esempio
 
@@ -98,6 +113,13 @@ I file grezzi sono l’output primario dello strumento. Il backup è una copia i
 
 Si definisce dove vivono i grezzi (disco di laboratorio, server di Ateneo), chi può cancellarli, quanto a lungo si tengono. Una sola chiavetta non è un sistema. Si collaudano i ripristini. I PC di strumento non sono archivi a lungo termine: dischi pieni e guasti sono normali.
 
+```disegno
+titolo: Tre copie, un test
+riga: PC strumento | Copia laboratorio | Copia Ateneo
+freccia: una volta l’anno
+riga: Prova di ripristino | Non solo «è in chiavetta»
+```
+
 ### Esempio
 
 Al termine della giornata i file del lettore si copiano sul repository del gruppo con nome standard; la cancellazione sul PC strumento avviene solo dopo verifica della copia.
@@ -131,6 +153,12 @@ Molti strumenti (PCR real-time, lettori di piastre, microscopi, citometri) hanno
 ### Nel dettaglio
 
 Si distingue acquisizione e analisi. Si aggiornano software solo dopo verifica di compatibilità. Si proteggono account e metodi. Si esporta in formati aperti quando possibile (CSV, TIFF). La formazione degli utenti e un registro di manutenzione fanno parte del lavoro.
+
+```disegno
+titolo: Strumento, due software
+riga: Acquisizione (proprietario) | Export aperto | Analisi
+nota: Metodo salvato con versione. Manutenzione sul registro.
+```
 
 ### Esempio
 
@@ -166,6 +194,14 @@ Anche in laboratorio valgono password personali, sessioni chiuse, aggiornamenti 
 
 Niente password sulla post-it. Account distinti se il sistema lo consente. USB sconosciute fuori dai PC strumento. Dati di pazienti o volontari solo nei perimetri autorizzati. Il tecnologo segnala un PC compromesso, non lo «sistema» scaricando utility a caso.
 
+```disegno
+titolo: Minimo in lab
+passo: Account e logout
+passo: Dati sul perimetro Ateneo
+passo: USB sconosciute fuori
+passo: Segnalare, non «riparare» da internet
+```
+
 ### Esempio
 
 PC del microscopio: utente di strumento dedicato, logout a fine giornata, dati immagine sul repository, non su mail personale.
@@ -199,6 +235,12 @@ Repository e cartelle condivise di Ateneo, con versioni e permessi, sono il post
 ### Nel dettaglio
 
 Si usano spazi istituzionali quando disponibili. Permessi a chi serve. Nome file con versione. Si evita di avere cinque «SOP_finali» diverse in giro. Il tecnologo è curatore dei documenti operativi del laboratorio.
+
+```disegno
+titolo: Una SOP vigente
+riga: Bozza | Revisione | Cartella read-only
+nota: La mail non è l’archivio.
+```
 
 ### Esempio
 

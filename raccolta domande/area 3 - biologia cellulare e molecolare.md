@@ -6,7 +6,7 @@ Tecniche che un tecnologo DSBMC deve saper spiegare e applicare: acidi nucleici,
 
 ### Come si risponde
 
-Nome della tecnica, a che serve, passi essenziali, controllo positivo/negativo, un limite.
+Nome della tecnica, a che serve, passi essenziali, controllo positivo/negativo, un limite. Dalle sbobine: clonaggio, p53, RT vs qPCR, anticorpi, lessico di microbiologia.
 
 ### Da dove partire
 
@@ -29,6 +29,14 @@ L’estrazione isola acidi nucleici da cellule o tessuti, allontanando proteine 
 ### Nel dettaglio
 
 Si sceglie il metodo in base a matrice e scopo (colonne, precipitazione, kit). Per l’RNA si lavora evitando RNasi. Si misura concentrazione e rapporti di assorbanza; per l’integrità si usano gel o sistemi dedicati. Un campione «abbondante» ma contaminato fallisce la PCR. Si registrano lotto del kit, data e operatore.
+
+```disegno
+titolo: Qualità prima della reazione
+riga: Lisi | Separazione | Eluizione
+freccia: controlli
+riga: Concentrazione | 260/280 260/230 | Integrità (gel / RIN)
+nota: RNA: puntali e superfici trattati; DNA tollera di più, non il contrario.
+```
 
 ### Esempio
 
@@ -64,6 +72,16 @@ La PCR amplifica un tratto di DNA con cicli di denaturazione, annealing ed esten
 
 I primer definiscono la specificità. I controlli: bianco senza stampo, controllo positivo, eventualmente controllo di estrazione. La qPCR quantifica in tempo reale con curve e riferimenti. Contaminazioni da ampliconi precedenti sono un rischio: spazi e pipette separati. Il tecnologo non interpreta una banda unica come verità assoluta senza controlli.
 
+```disegno
+titolo: Un ciclo, tre temperature
+passo: Denaturazione — i filamenti si separano
+passo: Annealing — i primer si legano
+passo: Estensione — la polimerasi copia
+nota: Bianco + positivo ogni run. qPCR: Ct e gene di riferimento, non «una banda».
+```
+
+![Tre riquadri: denaturazione, annealing, estensione](figure/pcr.svg "Un ciclo di PCR")
+
 ### Esempio
 
 Saggio di espressione: RT, poi qPCR con geni di riferimento e curve di melting. Un pozzo senza stampo positivo indica contaminazione: si ferma la serie.
@@ -97,6 +115,15 @@ Il western blot separa proteine per massa, le trasferisce e le rivela con antico
 ### Nel dettaglio
 
 In entrambi servono anticorpi specifici, controlli e standard. Il western mostra dimensione e presenza relativa; l’ELISA è più adatto a quantificare molti campioni. Si documentano diluizioni, lotti di anticorpi e tempi. Un segnale senza controllo di carico (western) o senza curva standard (ELISA) è debole in discussione.
+
+```disegno
+titolo: Due vie per una proteina
+zona: Western | SDS-PAGE | Transfer | Anticorpo + loading control
+zona: ELISA | Piastra | Standard | Molti campioni
+nota: Stessa famiglia (anticorpo), domande diverse: «che massa?» vs «quanta?»
+```
+
+![Confronto western (gel e membrana) ed ELISA (piastra e curva)](figure/western-elisa.svg "Western vs ELISA")
 
 ### Esempio
 
@@ -132,6 +159,14 @@ La microscopia ottica osserva cellule vive o fissate. La fluorescenza usa fluoro
 
 Contrasto di fase per morfologia in vivo; fluorescenza per localizzazione. Si conoscono artefatti: photobleaching, segnale di fondo, sovrapposizione di canali. Si calibrano obiettivi e si annotano ingrandimento e scala. Il tecnologo acquisisce immagini riproducibili, non «la più bella» senza parametri.
 
+```disegno
+titolo: Cosa si sta davvero vedendo
+riga: Luce | Campione | Obiettivo
+freccia: digitale
+riga: Parametri salvati | Scala | File originale
+nota: Ingrandimento ≠ risoluzione. Senza primario = controllo di fondo.
+```
+
 ### Esempio
 
 Confluenza stimata al contrasto di fase; localizzazione di un marker in fluorescenza con controllo senza anticorpo primario.
@@ -165,6 +200,14 @@ I saggi di vitalità stimano quante cellule sono metabolicamente attive o integr
 ### Nel dettaglio
 
 Metodi colorimetrici, fluorimetrici o di conteggio con coloranti di esclusione. Servono controlli veicolo, bianco e, se possibile, un tossico noto. La densità di semina e il tempo di esposizione cambiano il risultato. Si ripete in indipendenti, non solo in triplicato tecnico sulla stessa piastra.
+
+```disegno
+titolo: Una piastra che si può discutere
+riga: Bianco | Veicolo | Dosi | Controllo tossico
+freccia: n
+riga: Replica tecnica | Replica biologica | Tempo 24/48 h
+nota: Metabolismo (MTT) ≠ membrana (trypan) ≠ proliferazione.
+```
 
 ### Esempio
 
@@ -200,6 +243,14 @@ Un controllo negativo non deve dare segnale; un controllo positivo deve darlo. L
 
 Senza controlli non si interpreta un risultato. Si registrano lotti, passaggi cellulari, strumenti e operatori. Una differenza «significativa» su una sola run non è ancora una conclusione. Il tecnologo propone il piano di controlli prima di partire, non dopo un risultato strano.
 
+```disegno
+titolo: Prima i controlli, poi il «wow»
+passo: Negativo — non deve segnalare
+passo: Positivo — deve segnalare
+passo: Se uno dei due fallisce, la run non si interpreta
+nota: Replica tecnica = stessa piastra. Biologica = esperimento rifatto.
+```
+
 ### Esempio
 
 PCR con bianco positivo: si invalida la run. Western senza loading control: non si confrontano intensità fra corsie.
@@ -215,3 +266,262 @@ Definire i due controlli, dire quando una run si scarta, collegare alla document
 ### Approfondire
 
 - [Metodo scientifico](https://it.wikipedia.org/wiki/Metodo_scientifico)
+
+## Clonaggio, vettori e selezione (da Biologia molecolare)
+
+**Prove:** scritta, orale
+**Tag:** clonaggio, plasmidi, antibiotico
+**Semaforo:** giallo
+
+### Inquadramento
+
+Dalle lezioni di magistrale (ripasso BM e clonaggio): come si mette un inserto in un vettore e perché «cresce sulla piastra» non basta.
+
+### Definizione
+
+Il clonaggio molecolare inserisce un frammento di DNA in un vettore (spesso un plasmide) che si replica in un ospite. La selezione (antibiotico, marker) arricchisce chi ha preso il vettore.
+
+### Nel dettaglio
+
+Passi: taglio o assemblaggio, ligasi o metodo equivalente, trasformazione, piastra selettiva, verifica (colonia-PCR, digest, sequenza). Un tecnologo distingue colonia resistente e inserto corretto. I controlli: vettore senza inserto, no-DNA, digest del miniprep. Non si manda in espressione un clone «perché la colonia c’era».
+
+```disegno
+titolo: Dal frammento al clone verificato
+riga: Inserto | Vettore | Assemblaggio
+freccia: trasformazione
+riga: Piastra + antibiotico | Colonia | Verifica (PCR/digest/Sanger)
+nota: Resistenza ≠ inserto giusto. Verifica prima dell’esperimento a valle.
+```
+
+### Esempio
+
+Miniprep di 8 colonie: 2 con inserto nel verso giusto. Si sequenziano quelle, non tutte le resistenze.
+
+### In sede di prova
+
+Vettore, selezione, un controllo, perché la colonia da sola non certifica.
+
+### Errori da evitare
+
+- Confondere trasformazione e trasfezione.
+- Saltare la verifica.
+
+### Approfondire
+
+- Sbobine Biologia molecolare, lez. 1–2 clonaggio
+- [Clonazione (biologia molecolare)](https://it.wikipedia.org/wiki/Clonazione_(biologia_molecolare))
+
+## p53, danno al DNA e checkpoint (da Biologia molecolare)
+
+**Prove:** orale, scritta
+**Tag:** p53, checkpoint, apoptosi
+**Semaforo:** giallo
+
+### Inquadramento
+
+Lezione classica Candi/Bernassola. Utile se chiedono un esempio di via cellulare, non un trattato di oncologia.
+
+### Definizione
+
+p53 è un fattore di transcrizione che, in risposta a danno o stress, può arrestare il ciclo, tentare la riparazione o spingere verso apoptosi. È frequentemente alterato nei tumori.
+
+### Nel dettaglio
+
+In laboratorio si vede come western, qPCR di target, saggi di ciclo o di morte dopo un danno (farmaco, UV). Il tecnologo non racconta «il gene del cancro»: racconta input (danno), nodo (p53/MDM2), output (arresto o morte) e un controllo (linea p53-null vs wild-type, se ce l’ha).
+
+```disegno
+titolo: Tre uscite da uno stress
+riga: Danno al DNA | Attivazione p53 | Trascrizione di target
+freccia: decisione
+riga: Arresto / riparo | Senescenza | Apoptosi
+nota: Senza p53 funzionante il checkpoint è cieco: utile come modello, non come slogan.
+```
+
+### Esempio
+
+Dopo un agente genotossico: aumento di p53 e di p21, arresto in G1. In una linea mutata lo stesso danno passa il checkpoint.
+
+### In sede di prova
+
+Ruolo, tre esiti, un saggio con cui lo misureresti, un limite (contesto tumore ≠ coltura).
+
+### Errori da evitare
+
+- «p53 causa il cancro» senza meccanismo.
+- Elenco infinito di target.
+
+### Approfondire
+
+- Sbobine BM: p53 (lez. 17) e danno al DNA
+
+## PCR vs RT-PCR vs qPCR, in una frase ciascuna
+
+**Prove:** scritta, orale
+**Tag:** RT-PCR, qPCR
+**Semaforo:** verde
+
+### Inquadramento
+
+Confusione frequentissima allo scritto. Tre strumenti, tre domande.
+
+### Definizione
+
+PCR: amplifica DNA. RT-PCR: parte da RNA, lo copia in cDNA, poi amplifica. qPCR (real-time): misura l’accumulo del prodotto durante i cicli.
+
+### Nel dettaglio
+
+Per l’espressione genica: RNA → cDNA → qPCR con riferimento. Una PCR su gel dice presenza/assenza (o taglia), non una quantità fine. La RT senza controllo minus-RT può amplificare DNA genomico residuo. Il tecnologo scrive sul quaderno quale delle tre ha fatto.
+
+```disegno
+titolo: Quale reazione stai facendo
+zona: PCR | Stampo DNA | Gel o presenza
+zona: RT-PCR | Stampo RNA | cDNA di mezzo
+zona: qPCR | Fluorescenza ogni ciclo | Quantità relativa
+nota: «Fare una PCR sull’RNA» senza RT è una frase da evitare.
+```
+
+### Esempio
+
+Marker di differenziamento: RNA, minus-RT, qPCR vs housekeeper. Non un gel «più bello».
+
+### In sede di prova
+
+Le tre definizioni, un controllo specifico della RT, cosa non misura il gel.
+
+### Errori da evitare
+
+- Usare PCR, RT e real-time come sinonimi.
+- Quantificare da una foto di gel senza standard.
+
+### Approfondire
+
+- [RT-PCR](https://it.wikipedia.org/wiki/RT-PCR)
+
+## Antigeni, anticorpi e specificità di un saggio (da Immunologia)
+
+**Prove:** scritta, orale
+**Tag:** anticorpo, epitopo, specificità
+**Semaforo:** verde
+
+### Inquadramento
+
+Dalle sbobine di Immunologia: western ed ELISA stanno in piedi se si sa che cosa riconosce l’anticorpo.
+
+### Definizione
+
+Un antigene è ciò che il sistema immunitario può riconoscere. Un anticorpo lega un epitopo. In laboratorio l’anticorpo è un reagente: primario riconosce il bersaglio, secondario riconosce il primario e porta il segnale.
+
+### Nel dettaglio
+
+Monoclonale: un epitopo, più pulito, a volte troppo stretto (isoforme). Policlonale: più epitopi, più robusto, più fondo. Si valida su lisato noto, peptide di blocco o knockout quando possibile. Il tecnologo registra clone, lotto, diluizione. Un western « sporco » si discute come specificità, non si ritaglia.
+
+```disegno
+titolo: Chi lega chi
+riga: Antigene / epitopo | Primario | Secondario + rivelazione
+freccia: lettura
+riga: Specificità | Lotto | Controllo senza primario
+nota: L’anticorpo è un lotto, non una magia: cambia il lotto, si rivalida.
+```
+
+### Esempio
+
+ELISA di citochina: curva standard della stessa specie, bianco, spike di recupero su un campione.
+
+### In sede di prova
+
+Antigene vs anticorpo, primario/secondario, un modo per dubitare della banda.
+
+### Errori da evitare
+
+- Dire «l’anticorpo è specifico» senza criterio.
+- Confondere immunità innata e saggio ELISA.
+
+### Approfondire
+
+- Sbobine Immunologia / Immunotecnologia
+
+## Sterilità microbica vs asepsi di coltura (da Microbiologia)
+
+**Prove:** orale, scritta
+**Tag:** microbiologia, sterilizzazione, disinfezione
+**Semaforo:** giallo
+
+### Inquadramento
+
+Lezioni D’Agostini/Cartesio: parole che in cappa si usano male.
+
+### Definizione
+
+Sterilizzare è eliminare (o rendere non vitali) i microrganismi da un oggetto o un terreno, con un processo validato. Disinfettare riduce la carica su superfici. Asepsi è il comportamento che non reintroduce microrganismi dopo.
+
+### Nel dettaglio
+
+Autoclave per vetreria e rifiuti appropriati; filtri per terreni termolabili; UV e alcol sulla cappa non sostituiscono l’autoclave. Un terreno «sembra limpido» non è una prova di sterilità. Il tecnologo distingue contaminazione di coltura (batteri/funghi/micoplasma) e infezione sperimentale deliberata (BSL).
+
+```disegno
+titolo: Tre parole, tre gesti
+passo: Sterilizzazione — processo (autoclave, filtro) prima dell’uso
+passo: Disinfezione — superficie, carica ridotta
+passo: Asepsi — non reintrodurre sotto flusso
+nota: L’alcol sulla cappa non sterilizza il terreno nel flacone chiuso ieri.
+```
+
+### Esempio
+
+Terreno filtrato 0,22 µm, aliquote, prova di sterilità a 37 °C su una aliquota prima del lotto in uso.
+
+### In sede di prova
+
+Definizioni, un esempio di processo, perché l’alcol non basta.
+
+### Errori da evitare
+
+- Sinonimi sterilizzazione / disinfezione / asepsi.
+- UV come sterilizzazione del laboratorio intero.
+
+### Approfondire
+
+- Sbobine Microbiologia clinica
+- [Sterilizzazione](https://it.wikipedia.org/wiki/Sterilizzazione_(microbiologia))
+
+## Mutazione, polimorfismo e modello genetico (da Genetica medica)
+
+**Prove:** orale
+**Tag:** mutazione, SNP, genotipo
+**Semaforo:** rosso
+
+### Inquadramento
+
+Utile in un orale ampio o in inglese tecnico. Restare sul laboratorio.
+
+### Definizione
+
+Una mutazione è una variazione della sequenza. In clinica si distingue spesso da un polimorfismo frequente; in laboratorio si descrive la variante e l’effetto sul saggio, senza diagnosticare.
+
+### Nel dettaglio
+
+Un modello cellulare o animale «knock-out» è una perdita di funzione costruita. Un SNP può essere silente o cambiare un saggio di genotipizzazione. Il tecnologo estrae, amplifica, documenta primer e controlli; l’interpretazione clinica non è nel profilo 011.
+
+```disegno
+titolo: Dalla variante al saggio
+riga: Sequenza di riferimento | Variante | Saggio (PCR, sequenza)
+freccia: interpretazione
+riga: Laboratorio (genotipo del campione) | Non diagnosi | Referto solo se previsto
+```
+
+### Esempio
+
+Confermare un knock-out: PCR + sequenza sul locus, non solo il fenotipo della piastra.
+
+### In sede di prova
+
+Variante vs saggio, limite del ruolo, un controllo.
+
+### Errori da evitare
+
+- Fare il genetista clinico.
+- Confondere knock-out e knockdown (siRNA).
+
+### Approfondire
+
+- Sbobine Genetica medica, solo lessico di laboratorio

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-labelledby="t d">
+  <title id="t">Cappa a flusso: piano di lavoro e aria</title>
+  <desc id="d">Schema frontale: filtro HEPA in alto, flusso verso il piano, griglie libere, zona di lavoro al centro.</desc>
+  <rect width="640" height="280" fill="#f3f7f8"/>
+  <rect x="80" y="36" width="480" height="200" rx="8" fill="#fff" stroke="#1a6b7c" stroke-width="2"/>
+  <rect x="100" y="52" width="440" height="28" fill="#d7ebea" stroke="#0f4c5c"/>
+  <text x="320" y="71" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#0f4c5c">Filtro HEPA — aria pulita</text>
+  <path d="M140 88 v70 M200 88 v70 M260 88 v70 M320 88 v70 M380 88 v70 M440 88 v70 M500 88 v70" stroke="#2a6f6f" stroke-width="2" marker-end="url(#a)"/>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#2a6f6f"/>
+    </marker>
+  </defs>
+  <rect x="160" y="168" width="320" height="36" rx="4" fill="#eef3f6" stroke="#0f4c5c"/>
+  <text x="320" y="191" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#152028">Zona di lavoro — flaconi aperti solo qui</text>
+  <rect x="100" y="214" width="48" height="10" fill="#8d3a2f"/>
+  <rect x="492" y="214" width="48" height="10" fill="#8d3a2f"/>
+  <text x="320" y="250" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" fill="#3a4a56">Rosso: griglie. Non coprirle con scatole o pipette.</text>
+</svg>

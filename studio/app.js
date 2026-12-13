@@ -175,7 +175,7 @@ function vaiHome() {
   principale.innerHTML = `
     <p class="kicker">Sapienza · tecnologo a tempo indeterminato · codice 011 · DSBMC</p>
     <h1>Studio per il profilo di tecnologo, voce per voce</h1>
-    <p class="lead">App di studio per il tecnologo Sapienza, codice 011. Ogni voce è una domanda da prova scritta o orale. Il semaforo indica quanto è plausibile che esca: verde molto, giallo possibile, rosso meno probabile. Nelle commissioni già chiuse di questo bando la scritta è tipicamente tre quesiti aperti in circa 60 minuti; l’orale mescola un tema del profilo, legislazione o Statuto, informatica e un colloquio in inglese.</p>
+    <p class="lead">App di studio per il tecnologo Sapienza, codice 011. Ogni voce è una domanda da prova scritta o orale. Il semaforo indica quanto è plausibile che esca. Le risposte integrano il programma del bando con i moduli della magistrale in Biotecnologie mediche (colture e istologia, molecolare, immunologia e microbiologia, genetica, statistica, bioetica e legislazione). Ogni concetto chiave ha uno schema da ridisegnare a mano.</p>
     <p class="legenda"><span class="semaforo verde">molto probabile</span><span class="semaforo giallo">possibile</span><span class="semaforo rosso">meno probabile</span></p>
     <div class="griglia">
       <article class="scheda"><strong>Prova scritta · 30 punti</strong><p>Teorico-pratica sul profilo dell’art. 2: colture, modelli animali, biologia cellulare e molecolare, gestione della ricerca. Soglia <em>21/30</em>.</p></article>
@@ -198,7 +198,7 @@ function vaiHome() {
   document.getElementById("inizia-5").onclick = () => apriArea("5");
   lato.innerHTML = `<p class="kicker">Come usarla</p>
     <p class="muto">Leggi la voce, chiudi, riscrivi. Segna «studiata» solo se tieni definizione, meccanismo ed esempio. In allenamento rispondi prima a mano.</p>
-    <p class="muto">Le tracce del codice 011 non sono ancora pubblicate: lo stile delle domande è ricavato dalle buste già uscite per altri codici dello stesso bando.</p>`;
+    <p class="muto">Le tracce del codice 011 non sono ancora pubblicate: lo stile delle domande è ricavato dalle buste già uscite per altri codici dello stesso bando. Le sbobine della magistrale sono rielaborate nelle voci, non copiate a lezione.</p>`;
   principale.focus();
 }
 
@@ -485,6 +485,19 @@ function htmlBlocchi(src) {
   let html = "";
   let i = 0;
   while (i < lines.length) {
+    if (/^!\[/.test(lines[i].trim())) {
+      const m = lines[i].trim().match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)/);
+      if (m) {
+        const alt = escapeHtml(m[1] || "");
+        let srcRaw = m[2];
+        if (srcRaw.includes("studio/figure/")) srcRaw = "figure/" + srcRaw.split("figure/").pop();
+        const srcImg = srcRaw.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+        const cap = m[3] ? `<figcaption>${escapeHtml(m[3])}</figcaption>` : (m[1] ? `<figcaption>${alt}</figcaption>` : "");
+        html += `<figure class="foto"><img src="${srcImg}" alt="${alt}" loading="lazy">${cap}</figure>`;
+        i += 1;
+        continue;
+      }
+    }
     if (lines[i].startsWith("```")) {
       const tipo = lines[i].slice(3).trim().toLowerCase();
       const buf = [];

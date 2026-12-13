@@ -26,6 +26,12 @@ Il colloquio spesso parte da «explain how you…». Serve un lessico stabile.
 
 Un set minimo: cell culture, primary cells, cell line, passage, confluence, sterile technique, laminar flow cabinet, contamination, mycoplasma, centrifuge, pipette, buffer, primer, positive/negative control, replicate, endpoint.
 
+```disegno
+titolo: Four words you must say
+riga: passage | confluence | control | replicate
+nota: If the word is missing, say the action: «I split the cells when the flask is about eighty percent full.»
+```
+
 ### Nel dettaglio
 
 Si allenano 10 frasi modello. Esempio: «I seed the cells at a defined density and incubate them at 37 °C with 5% CO₂.» «A negative control must show no signal.» Si evita di mescolare italiano. Se non si ricorda «confluence», si dice «when cells cover most of the flask surface».
@@ -64,6 +70,14 @@ Una risposta orale efficace ha quattro blocchi: purpose, materials, steps, contr
 
 Purpose: «to measure cell viability after treatment.» Materials: cells, medium, reagent. Steps: seed, treat, incubate, read. Controls: vehicle, blank, positive control. Si parla lentamente. Si chiude con «results are recorded in the lab notebook».
 
+```disegno
+titolo: One minute protocol
+passo: Purpose
+passo: Steps (seed, treat, read)
+passo: Controls
+passo: Notebook
+```
+
 ### Esempio
 
 «First I seed the cells. Then I add the compound. After 24 hours I run a viability assay with a vehicle control. Finally I export the raw data.»
@@ -94,6 +108,12 @@ Brano breve per allenare lettura e riassunto in inglese.
 
 Primary cells are isolated from tissues and retain many features of the original tissue, but they have a limited lifespan in culture. Cell lines can be expanded for many passages and support reproducible assays across laboratories. However, lines may diverge from the tissue of origin and must be authenticated. A technologist chooses the system according to the scientific question and documents passage number, medium and contamination checks.
 
+```disegno
+titolo: Contrast in four boxes
+riga: primary | close to tissue | short life
+riga: line | many passages | authenticate
+```
+
 ### Un abstract possibile
 
 The passage contrasts primary cells and cell lines. Primary cells are closer to the tissue but short-lived; lines are expandable and reproducible yet need authentication because they may diverge. Choice depends on the question, with documentation of passage, medium and contamination controls.
@@ -119,6 +139,13 @@ Tema trasversale facile da discutere in inglese.
 ### Il testo
 
 An experiment without a negative control cannot show whether a signal is specific. Without a positive control, a flat result may mean technical failure rather than a true biological absence. Reproducibility also requires independent biological replicates, not only technical repeats on the same plate. Good laboratory practice records raw data, reagent lots and instrument settings so that another operator can repeat the work.
+
+```disegno
+titolo: Two controls, two n
+passo: Negative — no signal expected
+passo: Positive — signal expected
+passo: Technical vs biological replicate
+```
 
 ### Un abstract possibile
 
@@ -149,6 +176,13 @@ Domande frequenti: Describe your lab experience. How do you avoid contamination?
 ### Nel dettaglio
 
 Per ciascuna: 3 frasi. Experience: role, techniques, responsibility. Contamination: sterile workflow + testing. PCR: amplification + controls. Data: raw vs processed, notebook. Failure: stop, check controls, document, discuss. Si evita il discorso infinito.
+
+```disegno
+titolo: Three sentences, then stop
+passo: What I did
+passo: How I checked
+passo: What I would do if it failed
+```
 
 ### Esempio
 

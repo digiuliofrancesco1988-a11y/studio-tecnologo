@@ -10,7 +10,7 @@ Definizione in due frasi, procedimento a passi, un rischio tipico, un controllo 
 
 ### Da dove partire
 
-Primarie vs linee, cappa e asepsi, passaggi e confluenza, micoplasma e autenticazione.
+Primarie vs linee, cappa e asepsi, passaggi e confluenza, micoplasma e autenticazione. Dalle sbobine di Istologia: polarità e limiti del monostrato; conta e tripan.
 
 ## Colture primarie e linee cellulari
 
@@ -29,6 +29,16 @@ Una coltura primaria deriva direttamente da un tessuto o da un organo e ha una v
 ### Nel dettaglio
 
 Nella primaria contano isolamento, reseeding e perdita di fenotipo con i passaggi. Nella linea contano autenticazione (identità della linea), passaggio controllato, densità di semina e monitoraggio di contaminazioni. Le linee risparmiano tempo e sono riproducibili fra laboratori; le primarie sono più vicine alla biologia del tessuto ma più variabili. Un tecnologo sa quando usare quale, e perché un risultato su linea non si trasferisce automaticamente a una primaria.
+
+```disegno
+titolo: Da tessuto a dato
+riga: Tessuto | Isolamento | Primaria
+freccia: pochi passaggi, fenotipo da documentare
+riga: Immortalizzazione o linea esistente | Autenticazione | Stock
+freccia: lavoro quotidiano
+riga: Passaggio N | Esperimento | File grezzo
+nota: La primaria decade; la linea senza autenticazione è un’altra cellula.
+```
 
 ### Esempio
 
@@ -64,6 +74,16 @@ L’asepsi è l’insieme di gesti che riducono l’ingresso di microrganismi. L
 
 Si distingue la cappa a flusso orizzontale o verticale per colture e la cappa di sicurezza biologica quando il materiale è potenzialmente infettivo. Prima del lavoro: accensione, sterilizzazione superfici, organizzazione degli oggetti. Durante: non ostruire le griglie, non parlare sul terreno, aprire i flaconi sotto flusso. Dopo: smaltimento, disinfezione, spegnimento secondo SOP. Un materiale «sterile» aperto fuori flusso non lo è più. Il tecnologo scrive la SOP e la fa rispettare anche a chi «ha fretta».
 
+```disegno
+titolo: Cappa, tre tempi
+passo: Prima — accendi, disinfetta, sistema il piano senza coprire le griglie
+passo: Durante — apri sotto flusso, non parlare sul terreno, un gesto alla volta
+passo: Dopo — chiudi, smaltisci, disinfetta, spegni secondo SOP
+nota: Fuori flusso = non più sterile. Cappa chimica ≠ cappa biologica.
+```
+
+![Schema di cappa: filtro HEPA, flusso verso il piano, griglie da non coprire](figure/cappa.svg "Cappa: il flusso vive se le griglie restano libere")
+
 ### Esempio
 
 Due operatori in cappa: uno tiene il terreno, l’altro le piastre. I tappi non si posano a testa in giù sul piano. Un pipettaggio fuori flusso su una piastra aperta è un incidente di processo, anche se «è andata bene».
@@ -97,6 +117,14 @@ Il passaggio è il trasferimento di cellule da un recipiente a un altro, di soli
 ### Nel dettaglio
 
 Si passa a una confluenza definita dal protocollo, spesso 70–90%, perché l’eccesso porta a stress, morte e selezione. Si conta, si calcola densità di semina, si annota il numero di passaggio. L’enzima di distacco si dose e si ferma (inibizione o rimozione). Un passaggio troppo frequente o troppo raro altera il fenotipo. Nei report si scrive: linea, passaggio, densità, terreno, data.
+
+```disegno
+titolo: Un passaggio
+riga: Confluenza 70–90% | Distacco | Stop enzima
+freccia: conta
+riga: Densità di semina | Nuovo recipiente | Passaggio N+1 sul quaderno
+nota: A tappeto pieno si seleziona, non si «coltiva meglio».
+```
 
 ### Esempio
 
@@ -132,6 +160,14 @@ Una contaminazione è la presenza di microrganismi o di altre linee cellulari no
 
 Segnali: torbidità del terreno, pH anomalo, detriti, crescita arrestata. Azioni: isolare la coltura, non «salvare» aprendo tutto il laboratorio, smaltire secondo SOP, sterilizzare, tracciare la fonte (terreno, siero, operatore, incubatore). Il micoplasma altera metabolismo e risultati senza essere evidente: si testa periodicamente e dopo un’anomalia. Una coltura contaminata non si «cura» con antibiotico per abitudine: si valuta se il protocollo lo consente e si documenta. Meglio ripartire da uno stock autenticato.
 
+```disegno
+titolo: Cosa si vede e cosa no
+zona: visibile | Batteri (torbido, pH) | Funghi (ifedi)
+zona: insidioso | Micoplasma (saggio dedicato) | Altra linea (autenticazione)
+freccia: isolare → non «curare» a sentimento → stock pulito
+nota: Antibiotico cronico nasconde, non risolve.
+```
+
 ### Esempio
 
 Terreno torbido in 24 ore: si sospende l’esperimento, si chiude il flacone, si avvisa il responsabile, si testa lo stock parallelo. Se il micoplasma è positivo sullo stock, si scarta e si riapre da un lotto testato.
@@ -165,6 +201,14 @@ Il terreno fornisce nutrienti e tampone; il siero spesso apporta fattori di cres
 ### Nel dettaglio
 
 Si conosce la formulazione del terreno richiesto dal protocollo, la percentuale di siero, gli antibiotici se previsti. Il CO₂ tipico al 5% serve al tampone bicarbonato. Temperature e umidità si verificano, non si danno per scontate. I lotti di siero e terreno si registrano: un cambio di lotto può spostare un esperimento. Il tecnologo non «migliora» il terreno a sentimento: segue SOP e, se propone una modifica, la documenta e la valida.
+
+```disegno
+titolo: Cosa tiene in vita la coltura
+riga: Terreno + tampone | Siero / fattori | 37 °C
+freccia: incubatore
+riga: ~5% CO₂ | Umidità | Lotto registrato
+nota: Il 5% di CO₂ esiste per il bicarbonato, non «per tradizione».
+```
 
 ### Esempio
 
@@ -200,6 +244,14 @@ L’autenticazione verifica l’identità della linea (spesso con profili geneti
 
 Linee scambiate o contaminate da altre linee sono un problema noto. Si autentica all’ingresso e dopo un periodo di lavoro. Lo stock: congelamento controllato, crioprotettore, registro di posizione, test di scongelamento. Non si tiene «tutto in coltura attiva» senza backup. Il tecnologo gestisce il banco azoto come un archivio: etichette, inventario, allarmi di livello.
 
+```disegno
+titolo: Due scudi
+riga: Arrivo linea | Autenticazione | Ingresso in uso
+freccia: congelamento
+riga: Stock master | Stock di lavoro | Test di scongelamento
+nota: Un vial senza posizione nel registro è un vial perso.
+```
+
 ### Esempio
 
 Una linea arriva da un collaboratore: si autentica prima di pubblicare dati. Si congelano tre vials di uno stock master e si lavora da uno stock di lavoro.
@@ -214,4 +266,94 @@ Perché autenticare, come si conserva, differenza fra stock master e di lavoro.
 
 ### Approfondire
 
-- [Crioconservazione](https://it.wikipedia.org/wiki/Crioconservazione)\n- [Linea cellulare](https://it.wikipedia.org/wiki/Linea_cellulare)
+- [Crioconservazione](https://it.wikipedia.org/wiki/Crioconservazione)
+- [Linea cellulare](https://it.wikipedia.org/wiki/Linea_cellulare)
+
+## Monostrato, polarità e «tessuto su chip» (da Istologia)
+
+**Prove:** scritta, orale
+**Tag:** polarità, monostrato, organoidi
+**Semaforo:** giallo
+
+### Inquadramento
+
+Dalle sbobine di Istologia: la cellula in piastra non è il tessuto. Serve quando chiedono limiti del modello in vitro.
+
+### Definizione
+
+In un epitelio in vivo le cellule hanno polarità (apice e base), giunzioni e matrice. In piastra molte linee crescono in monostrato e perdono parte di quell’organizzazione.
+
+### Nel dettaglio
+
+Il tecnologo sa che un saggio su monostrato misura una cellula adattata alla plastica, non l’organo. I modelli 3D (sferoidi, organoidi, tessuti su chip) cercano di recuperare architettura e scambi, ma chiedono SOP, imaging e controlli diversi. Non si «vende» un organoide come animale sostituito in automatico: si dice che cosa riproduce e che cosa no.
+
+```disegno
+titolo: Dal tessuto alla piastra
+riga: Tessuto polarizzato | Giunzioni e matrice | Organo
+freccia: isolamento
+riga: Monostrato | Perdita di architettura | Saggio rapido
+freccia: se serve struttura
+riga: 3D / organoide | Chip | Limiti da dichiarare
+nota: Istologia in magistrale: morfologia prima della tecnica.
+```
+
+### Esempio
+
+Barriera intestinale: un monostrato Caco-2 polarizzato su inserto misura TEER; un organoide misura nicchie, non il transito clinico.
+
+### In sede di prova
+
+Polarità, limite del monostrato, quando si cita un modello 3D senza overclaim.
+
+### Errori da evitare
+
+- Trattare la piastra come un organo.
+- Dire che gli organoidi chiudono le 3R da soli.
+
+### Approfondire
+
+- Sbobine Istologia (tessuti, polarità, seminario tissue-on-chip)
+
+## Conta, vitalità e coloranti di esclusione
+
+**Prove:** scritta, orale
+**Tag:** conta, tripan, emocitometro
+**Semaforo:** verde
+
+### Inquadramento
+
+Gesto da tecnologo, spesso sottinteso nelle tracce operative.
+
+### Definizione
+
+Si conta per sapere quante cellule si seminano. Un colorante di esclusione (es. blu di tripan) entra nelle cellule con membrana non integra: quelle si considerano non vitali al momento del conteggio.
+
+### Nel dettaglio
+
+Si risospende, si diluisce, si conta in camera (o con contatore validato) e si calcola densità × volume × diluizione. Si annota vitalità percentuale. Una vitalità bassa su uno stock scongelato è un criterio di scarto, non un numero da ignorare. Il tripan non misura apoptosi tardiva: è uno snapshot di membrana.
+
+```disegno
+titolo: Conteggio in quattro numeri
+passo: Risospendi in modo omogeneo
+passo: Diluisci (e annota il fattore)
+passo: Conta quadranti / volume noto
+passo: Cellule/ml = conta × diluizione × fattore camera
+nota: Vitalità % = vive / (vive + morte) × 100. Semina sulle vive.
+```
+
+### Esempio
+
+Scongelamento: 4×10^6/ml, vitalità 55%. Non si semina «come sempre»: si decide se scartare o adattare il protocollo e si scrive.
+
+### In sede di prova
+
+Formula di conta, vitalità, perché si semina sulle vitali, limite del tripan.
+
+### Errori da evitare
+
+- Seminare sul volume «a occhio».
+- Confondere tripan e saggio metabolico (MTT).
+
+### Approfondire
+
+- [Emocitometro](https://it.wikipedia.org/wiki/Emocitometro)

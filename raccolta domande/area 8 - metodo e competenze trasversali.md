@@ -30,6 +30,14 @@ In procedure affini la scritta è tipicamente tre quesiti aperti in circa 60 min
 
 Si controlla sempre l’avviso e l’eventuale verbale della propria commissione: durata e criteri possono essere precisati lì. In 60 minuti: 3–4 minuti di scaletta per quesito, poi scrittura densa. All’orale: risposte strutturate, non monologhi. Portare documento e arrivare in orario: chi non si presenta alla scritta è rinunciatario.
 
+```disegno
+titolo: Un’ora, tre buste
+passo: 4 min — leggere e scalettare tutti e tre
+passo: 15 min × 2 quesiti più solidi
+passo: 15 min sul terzo
+passo: 7 min — rilettura
+```
+
 ### Esempio
 
 Al via: si leggono i tre quesiti, si assegnano i minuti, si rispondono prima i due più solidi, si torna sul terzo.
@@ -63,6 +71,14 @@ Una risposta convincente ha: definizione, meccanismo/procedura, controllo o limi
 ### Nel dettaglio
 
 Minuto 0–2: elenco di 4 parole chiave. Minuto 2–12: scrittura. Minuto 12–15: rilettura e una frase di chiusura che risponde alla domanda. Se il quesito è operativo (es. contaminazione), i passi in ordine valgono più della teoria lunga.
+
+```disegno
+titolo: Quattro blocchi sulla pagina
+passo: Definizione
+passo: Meccanismo o passi
+passo: Controllo / limite
+passo: Esempio — e una riga che risponde alla domanda
+```
 
 ### Esempio
 
@@ -98,6 +114,14 @@ Autonomia è portare a termine i compiti assegnati organizzando tempi e risorse,
 
 Si elencano i compiti della giornata, si fissano scadenze dure (campioni deperibili, slot strumento) e si proteggono. Si comunica un ritardo in anticipo. Autonomia non è fare tutto da soli: è non dover essere inseguiti per i compiti ordinari.
 
+```disegno
+titolo: STAR in laboratorio
+passo: Situation — tre batch, strumento fermo
+passo: Task — campioni deperibili prima
+passo: Action — riprioritizzo e avviso
+passo: Result — niente perdita, ritardo dichiarato
+```
+
 ### Esempio
 
 «Avevo tre batch da processare e uno strumento in manutenzione: ho riprioritizzato i campioni deperibili, spostato gli altri, avvisato il responsabile entro un’ora.»
@@ -131,6 +155,12 @@ Collaborare è allineare obiettivi, tempi e linguaggi fra ruoli diversi, tenendo
 ### Nel dettaglio
 
 Si traduce il bisogno scientifico in vincoli operativi (tempi di crescita, slot, costi). Si scrive cosa serve all’altro ruolo. Si rispettano i confini: il tecnologo non firma scelte cliniche o scientifiche fuori mandato; il ricercatore non bypassa le SOP di sicurezza.
+
+```disegno
+titolo: Due ruoli, una SOP
+riga: Domanda scientifica | Vincolo di lab | Calendario
+nota: Confini: sicurezza e SOP non si bypassano «per l’esperimento».
+```
 
 ### Esempio
 
@@ -166,6 +196,15 @@ Risolvere in modo costruttivo significa contenere il danno, capire la causa con 
 
 Ordine: sicurezza → salvare ciò che si può → diagnosi con controlli → opzioni (ripetere, cambiare lotto, spostare slot) → decisione condivisa → annotazione. Si evita di incolpare e di nascondere. La flessibilità verso l’innovazione, nel bando, passa anche da «proviamo un protocollo migliore dopo aver validato».
 
+```disegno
+titolo: Imprevisto in cinque mosse
+passo: Sicurezza
+passo: Salvare campioni
+passo: Controlli / causa
+passo: Opzioni
+passo: Decisione + quaderno
+```
+
 ### Esempio
 
 Incubatore fuori specifica: si trasferiscono le colture critiche, si interrompe l’esperimento non essenziale, si chiama manutenzione, si registra il fermo.
@@ -199,6 +238,13 @@ Strategia: descrivere la funzione dell’istituto, dichiarare di voler verificar
 ### Nel dettaglio
 
 Meglio: «Il Consiglio di Amministrazione si occupa di indirizzo economico-patrimoniale; la composizione esatta è nello Statuto vigente, che consulterei.» Peggio: un numero di articolo sbagliato. Lo stesso vale per SOP e norme di biosicurezza.
+
+```disegno
+titolo: Invece di inventare
+passo: Funzione dell’istituto
+passo: «Verifico sul testo vigente»
+passo: Esempio operativo
+```
 
 ### Esempio
 
