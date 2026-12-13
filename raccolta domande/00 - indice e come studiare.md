@@ -30,6 +30,6 @@ Nelle commissioni già chiuse (es. codice 013) la scritta è **tre quesiti apert
 7. Informatica di laboratorio  
 8. Metodo e competenze trasversali  
 
-Le voci rielaborano i corsi della magistrale in Biotecnologie mediche (cartella `UNI`) dove sono affini al bando 011: non sono sbobine copiate. Gli schemi e le figure si ridisegnano a mano prima della prova.
+Le voci rielaborano i corsi della magistrale e altro materiale di laboratorio (colture 3D/organoidi, GCCP, organizzazione PCR) dove sono affini al bando 011: non sono dispense copiate. Gli schemi e le figure si ridisegnano a mano prima della prova.
 
 Materiale non ufficiale. Verificare sempre il testo vigente di Statuto e norme.

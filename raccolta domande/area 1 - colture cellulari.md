@@ -285,7 +285,7 @@ In un epitelio in vivo le cellule hanno polarità (apice e base), giunzioni e ma
 
 ### Nel dettaglio
 
-Il tecnologo sa che un saggio su monostrato misura una cellula adattata alla plastica, non l’organo. I modelli 3D (sferoidi, organoidi, tessuti su chip) cercano di recuperare architettura e scambi, ma chiedono SOP, imaging e controlli diversi. Non si «vende» un organoide come animale sostituito in automatico: si dice che cosa riproduce e che cosa no.
+Il tecnologo sa che un saggio su monostrato misura una cellula adattata alla plastica, non l’organo. I modelli 3D (sferoidi, organoidi, tessuti su chip) cercano di recuperare architettura e scambi, ma chiedono SOP, imaging e controlli diversi. Un organoide è un cluster 3D da staminali o progenitori che si auto-organizza; manca di vasi, innervazione e immunità e dipende spesso da una matrice artificiale. Non si «vende» come animale sostituito in automatico.
 
 ```disegno
 titolo: Dal tessuto alla piastra
@@ -357,3 +357,178 @@ Formula di conta, vitalità, perché si semina sulle vitali, limite del tripan.
 ### Approfondire
 
 - [Emocitometro](https://it.wikipedia.org/wiki/Emocitometro)
+
+## Aderenti, in sospensione e limite di Hayflick
+
+**Prove:** scritta, orale
+**Tag:** adesione, sospensione, senescenza
+**Semaforo:** verde
+
+### Inquadramento
+
+Dalle lezioni di laboratorio (Teramo / esercitazione De Marchis): due modi di crescere e un limite biologico delle primarie.
+
+### Definizione
+
+Le cellule aderenti richiedono un substrato (plastica trattata, a volte rivestimento). Quelle in sospensione crescono nel volume del terreno. Il limite di Hayflick è il numero finito di divisioni delle cellule somatiche normali prima della senescenza.
+
+### Nel dettaglio
+
+L’adesione passa da integrine e da fattori nel siero. Per staccarle si usa tripsina/EDTA a tempo controllato, poi si ferma l’enzima. Le linee ematopoietiche e molte tumorali stanno in sospensione: non si «passano» con la tripsina, si diluiscono. Una primaria finita non è un fallimento di tecnica: è biologia. Le continue (spontanee o immortalizzate, es. HeLa) aggirano quel limite e per questo vanno autenticate.
+
+```disegno
+titolo: Due crescite, un limite
+zona: Aderenti | Plastica / coating | Distacco enzimatico
+zona: Sospensione | Diluizione | Niente tripsina di routine
+freccia: primarie
+riga: Divisioni finite | Senescenza (Hayflick) | Linea continua se immortalizzata
+```
+
+### Esempio
+
+Fibroblasti primari: 8–12 passaggi e poi rallentano. Una K562 si diluisce tre volte a settimana senza distacco.
+
+### In sede di prova
+
+Aderenti vs sospensione, perché la tripsina, che cos’è Hayflick, perché HeLa non «invecchia» come una primaria.
+
+### Errori da evitare
+
+- Tripsinare una coltura in sospensione «per abitudine».
+- Dire che tutte le linee sono infinite.
+
+### Approfondire
+
+- Lezioni Gioia (tipologie) e De Marchis (esercitazione)
+- [Limite di Hayflick](https://it.wikipedia.org/wiki/Limite_di_Hayflick)
+
+## Colture 3D: sferoidi, scaffold e sei tecniche
+
+**Prove:** scritta, orale
+**Tag:** 3D, sferoidi, hanging drop, scaffold
+**Semaforo:** verde
+
+### Inquadramento
+
+Figura classica delle tecniche 3D e rassegna Di Maggio (Biochimica Clinica 2024): dal 2D all’organoide. In prova si nominano le vie, non il catalogo dei kit.
+
+### Definizione
+
+Una coltura 3D fa aggregare o crescere le cellule in volume, con o senza scaffold, per recuperare contatti e gradienti assenti nel monostrato.
+
+### Nel dettaglio
+
+Sei famiglie da saper disegnare: (A) liquid overlay su superficie anti-adesione; (B) hanging drop, aggregato in punta di goccia; (C) inclusione in idrogel; (D) spinner/bioreattore in agitazione; (E) scaffold poroso; (F) bioprinting con bio-ink. Sferoide = aggregato spesso tumorale o di linea. Organoide = auto-organizzazione da staminale, più tipi cellulari, più pretese e più limiti (niente vasi, niente immunità). Il tecnologo fissa densità, matrice, cambio terreno e criteri di scarto; non promette «l’organo in piastra».
+
+```disegno
+titolo: 2D → aggregato → organoide
+riga: Monostrato | Sferoide | Organoide / scaffold
+nota: Più fedele al tessuto = più SOP, più costi, più cosa dichiarare che manca.
+```
+
+![Sei tecniche di coltura 3D, schema di studio](figure/colture-3d.svg "A overlay, B hanging drop, C idrogel, D spinner, E scaffold, F bioprinting")
+
+### Esempio
+
+Screening citotossico: prima monostrato, poi sferoidi hanging drop sugli hit, perché il farmaco penetra peggio nel nucleo necrotico.
+
+### In sede di prova
+
+Differenza 2D/3D, tre tecniche a scelta, sferoide ≠ organoide, un limite.
+
+### Errori da evitare
+
+- Usare organoide e sferoide come sinonimi.
+- Elencare marche di Matrigel come se fossero la definizione.
+
+### Approfondire
+
+- Di Maggio, *Biochimica Clinica* 2024 (2D → organoidi)
+- Slide organoidi (definizione, self-organization, limiti)
+
+## Inserti, polarità e compartimenti (apicale / basale)
+
+**Prove:** orale, scritta
+**Tag:** insert, transwell, polarità
+**Semaforo:** giallo
+
+### Inquadramento
+
+L’inserto (Transwell e analoghi) è lo strumento con cui si misura una barriera. La nota Thermo sugli hanging tab è troppo da catalogo: in prova basta il principio.
+
+### Definizione
+
+Un inserto è una membrana porosa sospesa nel pozzetto. Le cellule polarizzate vedono un compartimento apicale (dentro l’inserto) e uno basale (sotto).
+
+### Nel dettaglio
+
+Si sceglie il poro (0,4 µm per barriera senza migrazione cellulare; 8 µm per invasione). Il terreno deve bagnare entrambi i lati; l’altezza dell’inserto cambia i volumi. Si misura TEER o passaggio di un tracciante. Un tecnologo annota lotto, poro, volumi e non lascia bolle sotto la membrana.
+
+```disegno
+titolo: Due bagni, una membrana
+riga: Terreno apicale | Monostrato polarizzato | Terreno basale
+nota: Poro piccolo = trasporto. Poro grande = migrazione. Niente bolle.
+```
+
+### Esempio
+
+Caco-2 su 0,4 µm: TEER stabile prima del saggio di permeabilità di un composto.
+
+### In sede di prova
+
+A che serve l’inserto, apicale vs basale, perché il poro.
+
+### Errori da evitare
+
+- Trattarlo come una piastra normale.
+- Inventare volumi di un catalogo.
+
+### Approfondire
+
+- Uso in barriera epiteliale (Caco-2, endotelio)
+
+## GCCP in cappa: quarantena, una linea per volta, 81/08
+
+**Prove:** scritta, orale
+**Tag:** GCCP, 81/08, quarantena, BSL
+**Semaforo:** verde
+
+### Inquadramento
+
+Dalla procedura SPP Pisa (richiami D.Lgs 81/08 e GCCP): è il comportamento da tecnologo, non il regolamento dell’ateneo di origine.
+
+### Definizione
+
+Le Good Cell Culture Practice sono le regole che tengono identità, sterilità e fenotipo. Le colture sono agenti biologici: accesso, DPI e rifiuti seguono il 81/08 e, se MOGM, le autorizzazioni dedicate.
+
+### Nel dettaglio
+
+Linea nuova: quarantena fino a identità e micoplasma. Una linea per volta in cappa. Terreni e flaconi dedicati, non «un po’ di questo siero per tutte». Antibiotico non come coperta permanente. Primarie non dal sangue dello staff. Fuori dall’incubatore il meno possibile. Camice da colture, guanti, occhiali; rifiuti liquidi non nel lavandino. iPSC e organoidi da intestino/vie aeree: rischio extra di micoplasma latente.
+
+```disegno
+titolo: Arrivo di una linea
+passo: Quarantena (identità + micoplasma)
+passo: Una linea per volta in cappa
+passo: Stock master autenticato
+passo: Uso quotidiano con SOP
+nota: 81/08: cellule = agente biologico. MOGM = autorizzazione, anche solo a conservarle.
+```
+
+### Esempio
+
+Una fiasca donata «senza scheda»: non entra accanto alle HeLa autenticate. Quarantena, test, poi sì o smaltimento.
+
+### In sede di prova
+
+Quarantena, una linea per volta, antibiotico, rifiuti, 81/08 in una frase.
+
+### Errori da evitare
+
+- Mescolare linee per «risparmiare cappa».
+- Scaricare il terreno in lavandino.
+- Dimenticare che le iPSC si tengono separate.
+
+### Approfondire
+
+- D.Lgs 81/08, titolo sul rischio biologico (testo vigente)
+- GCCP / banche autenticate (ECACC, ATCC)

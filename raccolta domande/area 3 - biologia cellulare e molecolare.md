@@ -98,6 +98,93 @@ Tre fasi, ruolo dei primer, controlli obbligatori, rischio contaminazione.
 
 - [Reazione a catena della polimerasi](https://it.wikipedia.org/wiki/Reazione_a_catena_della_polimerasi)
 
+## Laboratorio PCR: zona pulita e zona sporca
+
+**Prove:** scritta, orale
+**Tag:** pre-PCR, contaminazione, ampliconi
+**Semaforo:** verde
+
+### Inquadramento
+
+Linee guida di organizzazione di un laboratorio di medicina molecolare (Ursì et al., *Riv Med Lab* 2001): il tecnologo le racconta come flusso, non come storia della tecnica.
+
+### Definizione
+
+Si separa una zona pre-PCR (estrazione e mix senza stampo) da una zona di amplificazione e da una post-PCR (gel, rivelazione). Gli ampliconi non tornano mai indietro.
+
+### Nel dettaglio
+
+Premix completo prima di aggiungere il DNA. Tubo chiuso prima del campione successivo. Puntali con filtro, pipette dedicate per area, guanti nuovi in zona pulita. Reagenti in aliquote (niente freeze-thaw infiniti). Superfici: ipoclorito e etanolo 70% secondo SOP. Frigoriferi: kit, estratti e ampliconi fisicamente separati. Specificità (falsi +), sensibilità (inibitori, falsi −), riproducibilità (protocollo scritto). Il termociclatore si valuta per rampa, omogeneità del blocco e verifica periodica, non per la marca.
+
+```disegno
+titolo: Un senso solo
+passo: Pulita — estrazione e premix
+passo: Ciclatore — tubi chiusi
+passo: Sporca — gel e dati
+nota: Niente pipette, puntali o rack che tornano.
+```
+
+![Flusso pre-PCR, ciclatore, post-PCR](figure/pcr-zone.svg "Zona pulita a sinistra, ampliconi a destra")
+
+### Esempio
+
+Un operatore porta il gel in cappa di estrazione «un attimo»: si ferma la serie, si decontamina, si rifanno i bianchi.
+
+### In sede di prova
+
+Due zone, tre gesti anti-amplicone, perché il bianco positivo invalida.
+
+### Errori da evitare
+
+- Un’unica cappa per tutto.
+- Aprire tutti i tubi insieme.
+
+### Approfondire
+
+- Ursì, Bomba, De Marinis, *Riv Med Lab* 2001 (organizzazione PCR)
+
+## Sanger e NGS: cosa dice il tecnologo
+
+**Prove:** orale
+**Tag:** Sanger, NGS, sequenziamento
+**Semaforo:** giallo
+
+### Inquadramento
+
+Dalle lezioni di genomica: il 011 non chiede di allestire un NovaSeq. Chiede di non confondere PCR, Sanger e NGS.
+
+### Definizione
+
+Il sequenziamento Sanger legge un amplicone con dideossinucleotidi (ddNTP) che bloccano l’estensione; i frammenti si separano e si ricostruisce la sequenza. NGS (next generation) legge milioni di frammenti in parallelo.
+
+### Nel dettaglio
+
+Sanger: un locus, un clone, una conferma di mutazione o di inserto. NGS: pannelli, esomi, RNA-seq — ma restano estrazione, libreria, controlli e interpretazione a valle, spesso fuori dal banco del tecnologo di colture. Il campione cattivo (RNA degradato, DNA inibito) rovina qualsiasi piattaforma. Non si «fa NGS» su una colonia senza aver verificato l’inserto.
+
+```disegno
+titolo: Due scale
+zona: Sanger | Un amplicone | ddNTP | Elettroforesi
+zona: NGS | Libreria | Molti fragmenti | File e bioinformatica
+nota: Stessa esigenza a monte: acido nucleico di qualità.
+```
+
+### Esempio
+
+Conferma di un knock-out: PCR + Sanger sul locus. Uno screening di espressione su 20k geni: RNA-seq, non un gel.
+
+### In sede di prova
+
+Principio Sanger in tre frasi, quando basta, quando si cita NGS, qualità del campione.
+
+### Errori da evitare
+
+- PCR = sequenziamento.
+- Promettere diagnosi clinica.
+
+### Approfondire
+
+- Lezione genomica/sequenziamenti (principio Sanger; NGS solo come scala)
+
 ## Proteine: western blot ed ELISA in sintesi
 
 **Prove:** scritta, orale
