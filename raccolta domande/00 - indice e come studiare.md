@@ -1,6 +1,9 @@
 # Come usare questa raccolta
 
-Questa cartella è l’archivio stampabile dello **studio Tecnologo Sapienza, codice 011 (DSBMC)**. L’applicazione a video sta in `studio`: doppio clic su `avvia-studio.bat` nella cartella `tecnolologo`. Si apre su `http://127.0.0.1:8766/studio/`.
+Questa cartella è l’archivio stampabile dello **studio Tecnologo Sapienza, codice 011 (DSBMC)**. L’applicazione a video sta in `studio`:
+
+- **Online:** https://digiuliofrancesco1988-a11y.github.io/studio-tecnologo/studio/
+- **Solo rete locale:** doppio clic su `avvia-studio.bat` nella cartella `tecnolologo` → `http://127.0.0.1:8766/studio/`
 
 È un progetto distinto dallo studio per il concorso del Senato (cartella `segretario senato`, porta 8765).
 
